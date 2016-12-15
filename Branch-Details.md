@@ -1,4 +1,4 @@
-Here is a brief overview of the work and its purpose
+Here is a brief overview of the different branches and what there purpose is
 
 
 ### BRANCH USAGE
